@@ -9,3 +9,4 @@ In what is labeled as version 0.3.0, found and fixed a couple of issues:
 * There's some windows-specific code. Still need to re-test under Windows. IMHO, the platform-specific path code in Test::getTestFileName should not be necessary. Need to look into the root cause there.
 * There were some build issues with Qt 5. Optionally, should verify that this still compiles with Qt 4. 
 
+Command-line support might be nice so you could perhaps add this as a build-step.
